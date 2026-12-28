@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="340" viewBox="0 0 640 340" fill="none">
+ <defs>
+  <pattern id="grid" width="90" height="155.884" patternUnits="userSpaceOnUse">
+   <path d="M0 26 45 0 90 26V78L45 104 0 78V26M45 104V156" stroke="#84aeef" stroke-opacity=".33"/>
+  </pattern>
+  <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(33)"><path d="M0 0V5" stroke="#8ebfff" stroke-opacity=".4"/></pattern>
+  <path id="tile" d="M0-52 45-26V26L0 52-45 26V-26Z"/>
+  <g id="point" stroke="#a9c8ff"><circle r="6"/><circle r="2" fill="#a9c8ff"/></g>
+ </defs>
+ <g transform="translate(-12 33) rotate(-12 200 200)">
+  <rect x="-90" y="-155" width="820" height="600" fill="url(#grid)"/>
+  <use xlink:href="#tile" x="135" y="52" fill="url(#hatch)"/>
+  <use xlink:href="#tile" x="405" y="208" fill="url(#hatch)"/>
+  <use xlink:href="#tile" x="225" y="208" fill="#80adff" fill-opacity=".09" stroke="#8ab5ff"/>
+  <use xlink:href="#tile" x="270" y="130" stroke="#89abf0"/>
+  <use xlink:href="#tile" x="90" y="286" stroke="#89abf0"/>
+  <path d="M0 130H90L135 208H225L270 130H360L405 52H495" stroke="#a5cbff" stroke-width="1.5" stroke-dasharray="4 7"/>
+  <use xlink:href="#point" x="90" y="130"/><use xlink:href="#point" x="225" y="208"/><use xlink:href="#point" x="360" y="130"/>
+ </g>
+</svg>

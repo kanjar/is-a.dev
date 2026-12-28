@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="189" viewBox="0 0 336 189" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Client onboarding from profile through document review to approval</title>
+  <defs>
+    <linearGradient id="tint" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#81aeff" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#81aeff" stop-opacity="0"/>
+    </linearGradient>
+
+  </defs>
+  <rect width="336" height="189" fill="#101c33"/>
+  <path d="M0 35H336M0 90H336M0 145H336M64 0V189M116 0V189M168 0V189M220 0V189M272 0V189" stroke="#394a69" stroke-dasharray="4 5"/>
+  <path d="M68 113H98C131 113 113 64 145 64H193C225 64 207 113 239 113H280" stroke="#95bfff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="22" y="81" width="69" height="64" rx="10" fill="#101c33"/>
+  <rect x="22" y="81" width="69" height="64" rx="10" fill="url(#tint)" stroke="#95bfff" stroke-width="3"/>
+  <g transform="translate(56.5 113) scale(0.91)"><circle cy="-12" r="11" stroke="#d4e6ff" stroke-width="3.5"/><path d="M-21 22C-20 -2 20 -2 21 22H-21Z" stroke="#d4e6ff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="#93bfff" fill-opacity=".12"/></g>
+  <circle cx="121.5" cy="88.5" r="5" stroke="#95bfff" stroke-width="3" fill="#101c33"/>
+  <rect x="141" y="27" width="54" height="73" rx="6" fill="#101c33"/>
+  <rect x="141" y="27" width="54" height="73" rx="6" fill="url(#tint)" stroke="#95bfff" stroke-width="3"/>
+  <path d="M153 43H176M153 55H183M153 67H176" stroke="#d4e6ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M153 83H164" stroke="#95bfff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="216" cy="88.5" r="6" fill="#eaf3ff" stroke="#669fff" stroke-width="3"/>
+  <g transform="translate(279 113) scale(1.35)"><circle r="23" fill="#204376" stroke="#95bfff" stroke-width="3.5"/><path d="M-10 0L-3 7L11 -8" stroke="#eaf3ff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+</svg>

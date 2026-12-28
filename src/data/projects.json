@@ -1,0 +1,18 @@
+{
+  "ubs-dev": {
+    "title": "Reproducing bugs in complex forms",
+    "image": "images/developer-trace.svg"
+  },
+  "ubs": {
+    "title": "Client onboarding at UBS",
+    "image": "images/onboarding-flow.svg"
+  },
+  "saxo": {
+    "title": "SaxoTrader & SaxoInvestor",
+    "image": "images/market-replay.svg"
+  },
+  "abb": {
+    "title": "Managing project risks at ABB",
+    "image": "images/risk-radar.svg"
+  }
+}

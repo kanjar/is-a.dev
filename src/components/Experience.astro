@@ -1,0 +1,28 @@
+---
+import jobs from "../data/experience.json";
+---
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="timeline">
+    {jobs.map((job, index) => (
+      <article class="job" aria-labelledby={"job-" + index}>
+        <span class="wash" aria-hidden="true"></span>
+        <div class="job-heading">
+          <h3 id={"job-" + index}>{job.title}</h3>
+          <span class="date">{job.date}</span>
+        </div>
+        <div class="company">
+          {job.company}
+          {job.isContract && <small class="contract">Contract</small>}
+        </div>
+        <p>{job.description}</p>
+        <ul class="tags" aria-label="Technologies">
+          {job.tools.map((tool) => (
+            <li>{tool}</li>
+          ))}
+        </ul>
+      </article>
+    ))}
+  </div>
+</section>

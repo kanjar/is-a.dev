@@ -1,0 +1,24 @@
+---
+import projects from "../data/projects.json";
+import profile from "../data/profile.json";
+import ProjectCard from "./ProjectCard.astro";
+
+const descriptions = import.meta.glob("../data/projects/*.md", {
+  eager: true,
+  import: "Content",
+});
+---
+
+<section id="projects">
+  <h2>Projects</h2>
+  <p>{profile.projectsIntro}</p>
+  {Object.entries(projects).map(([id, project]) => {
+    const Description = descriptions[`../data/projects/${id}.md`];
+    if (!Description) throw new Error(`Missing src/data/projects/${id}.md`);
+    return (
+      <ProjectCard {...project}>
+        <Description />
+      </ProjectCard>
+    );
+  })}
+</section>

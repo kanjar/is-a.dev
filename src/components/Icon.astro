@@ -1,0 +1,32 @@
+---
+interface Props {
+  name: "mail" | "copy" | "cv";
+}
+const { name } = Astro.props;
+---
+
+<svg
+  width="20"
+  height="20"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  viewBox="0 0 24 24"
+  aria-hidden="true"
+>
+  {name === "mail" && (
+    <g>
+      <rect x="2" y="4" width="20" height="16" rx="3" />
+      <path d="m3 6 9 7 9-7" />
+    </g>
+  )}
+  {name === "cv" && <path d="M14 2H5v20h14V7l-5-5Zm0 0v6h5M9 12h6m-6 4h6" />}
+  {name === "copy" && (
+    <g>
+      <rect x="8" y="8" width="13" height="13" rx="2" />
+      <path d="M15 5V3H4l-1 1v11h2" />
+    </g>
+  )}
+</svg>

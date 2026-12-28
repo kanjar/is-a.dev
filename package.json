@@ -1,0 +1,35 @@
+{
+  "name": "portfolio",
+  "private": true,
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@typescript-eslint/parser": "^8.77.0",
+    "astro": "^7.5.3",
+    "eslint": "^10.17.0",
+    "eslint-plugin-astro": "^3.2.3",
+    "globals": "^16.5.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^15.5.2",
+    "prettier": "^3.10.3",
+    "prettier-plugin-astro": "^1.1.2",
+    "typescript": "^6.0.3"
+  },
+  "scripts": {
+    "prepare": "husky",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "dev": "astro dev --port 5173",
+    "dev:stop": "astro dev stop",
+    "build": "astro build",
+    "preview": "astro preview",
+    "precommit": "lint-staged"
+  },
+  "lint-staged": {
+    "*.{css,html,json,md}": "prettier --write",
+    "*.{js,mjs,cjs,astro}": [
+      "eslint --fix",
+      "prettier --write"
+    ]
+  }
+}

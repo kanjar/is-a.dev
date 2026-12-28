@@ -1,0 +1,22 @@
+---
+import profile from "../data/profile.json";
+import Icon from "./Icon.astro";
+---
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>{profile.invitation}</p>
+  <div class="mail">
+    <a href={"mailto:" + profile.email}>{profile.email}</a>
+    <button
+      type="button"
+      aria-label="Copy email address"
+      title="Copy email address"
+      hidden
+    >
+      <Icon name="copy" />
+    </button>
+    <span role="status"></span>
+  </div>
+  <p class="location">{profile.location}</p>
+</section>

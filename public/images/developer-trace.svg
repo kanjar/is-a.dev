@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="189" viewBox="0 0 336 189" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Developer request trace showing nested timings and a selected event</title>
+  <defs>
+    <linearGradient id="tint" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#81aeff" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#81aeff" stop-opacity="0"/>
+    </linearGradient>
+
+  </defs>
+  <rect width="336" height="189" fill="#101c33"/>
+  <path d="M0 35H336M0 90H336M0 145H336M64 0V189M116 0V189M168 0V189M220 0V189M272 0V189" stroke="#394a69" stroke-dasharray="4 5"/>
+  <path d="M29 45V63Q29 65 34 65H46M53 73V91Q53 93 58 93H72M79 101V147Q79 149 83 149H181M79 121H107" stroke="#5983bf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M220 14V175" stroke="#90baff" stroke-width="2" stroke-dasharray="5 5"/>
+  <rect x="22" y="29" width="292" height="16" rx="5" fill="#101c33"/>
+  <rect x="22" y="29" width="292" height="16" rx="5" fill="url(#tint)" stroke="#95bfff" stroke-width="2.5"/>
+  <rect x="46" y="57" width="78" height="16" rx="5" fill="#101c33"/>
+  <rect x="46" y="57" width="78" height="16" rx="5" fill="url(#tint)" stroke="#74a4e8" stroke-width="2.5"/>
+  <rect x="72" y="85" width="171" height="16" rx="5" fill="#101c33"/>
+  <rect x="72" y="85" width="171" height="16" rx="5" fill="#689fee" stroke="#c5deff" stroke-width="3"/>
+  <rect x="107" y="113" width="101" height="16" rx="5" fill="#101c33"/>
+  <rect x="107" y="113" width="101" height="16" rx="5" fill="url(#tint)" stroke="#74a4e8" stroke-width="2.5"/>
+  <rect x="181" y="141" width="108" height="16" rx="5" fill="#101c33"/>
+  <rect x="181" y="141" width="108" height="16" rx="5" fill="url(#tint)" stroke="#74a4e8" stroke-width="2.5"/>
+  <circle cx="220" cy="93" r="6" fill="#eaf3ff" stroke="#669fff" stroke-width="3"/>
+</svg>

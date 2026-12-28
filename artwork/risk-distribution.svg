@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="189" viewBox="0 0 336 189" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Risk distribution with a highlighted exposure threshold</title>
+  <defs>
+    <linearGradient id="tint" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#81aeff" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#81aeff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="area"><path d="M12 151 C47 151 64 144 82 114 C104 77 113 31 148 31 C186 31 194 82 220 107 C248 134 276 146 324 151 V156 H12Z"/></clipPath>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <path d="M1 0V7" stroke="#9bc5ff" stroke-width="2" opacity=".8"/>
+    </pattern>
+  </defs>
+  <rect width="336" height="189" fill="#101c33"/>
+  <path d="M0 35H336M0 90H336M0 145H336M64 0V189M116 0V189M168 0V189M220 0V189M272 0V189" stroke="#394a69" stroke-dasharray="4 5"/>
+  <path d="M12 151 C47 151 64 144 82 114 C104 77 113 31 148 31 C186 31 194 82 220 107 C248 134 276 146 324 151 V156 H12Z" fill="url(#tint)"/>
+  <g clip-path="url(#area)">
+    <rect x="220" y="24" width="116" height="132" fill="#629eff" fill-opacity=".29"/>
+    <rect x="220" y="24" width="116" height="132" fill="url(#hatch)"/>
+  </g>
+  <path d="M12 156H324" stroke="#5879a7" stroke-width="1.5"/>
+  <path d="M220 25V156" stroke="#90baff" stroke-width="2.5" stroke-dasharray="5 5"/>
+  <path d="M12 151 C47 151 64 144 82 114 C104 77 113 31 148 31 C186 31 194 82 220 107 C248 134 276 146 324 151" stroke="#95bfff" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="220" cy="107" r="6" fill="#eaf3ff" stroke="#669fff" stroke-width="3"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="189" viewBox="0 0 336 189" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Overlapping signal streams with a selected peak</title>
+  <defs>
+    <linearGradient id="tint" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#81aeff" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#81aeff" stop-opacity="0"/>
+    </linearGradient>
+
+  </defs>
+  <rect width="336" height="189" fill="#101c33"/>
+  <path d="M0 35H336M0 90H336M0 145H336M64 0V189M116 0V189M168 0V189M220 0V189M272 0V189" stroke="#394a69" stroke-dasharray="4 5"/>
+  <path d="M14 82C44 82 56 135 87 135S126 48 158 48S190 123 223 123S267 63 294 63Q309 63 322 73" stroke="#547ebf" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M14 129C44 129 61 100 87 100S127 69 155 69S201 144 232 144S265 84 292 84Q312 84 322 96" stroke="#689fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+  <path d="M14 109C48 109 52 72 83 72S119 144 150 144S192 38 223 38S256 107 286 107Q306 107 322 83V189H14Z" fill="url(#tint)"/>
+  <path d="M223 38V171" stroke="#678dc8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+  <path d="M14 109C48 109 52 72 83 72S119 144 150 144S192 38 223 38S256 107 286 107Q306 107 322 83" stroke="#95bfff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="223" cy="38" r="6" fill="#eaf3ff" stroke="#669fff" stroke-width="3"/>
+</svg>

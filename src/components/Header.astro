@@ -1,0 +1,34 @@
+---
+import profile from "../data/profile.json";
+import Icon from "./Icon.astro";
+const sections = ["About", "Skills", "Experience", "Projects", "Contact"];
+---
+
+<header>
+  <div class="scene" aria-hidden="true"></div>
+  <div class="identity">
+    <h1>{profile.name}</h1>
+    <p class="role">{profile.role}</p>
+    <p class="tagline">{profile.tagline}</p>
+  </div>
+  <nav aria-label="Sections">
+    {sections.map((section, i) => (
+      <a
+        href={"#" + section.toLowerCase()}
+        aria-current={i === 0 ? "location" : undefined}
+      >
+        {section}
+      </a>
+    ))}
+  </nav>
+  <div class="links">
+    <a href={profile.cv} target="_blank" rel="noopener">
+      <Icon name="cv" />
+      View CV
+    </a>
+    <a href={"mailto:" + profile.email}>
+      <Icon name="mail" />
+      Email me
+    </a>
+  </div>
+</header>

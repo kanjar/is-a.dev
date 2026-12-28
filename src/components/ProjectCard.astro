@@ -1,0 +1,42 @@
+---
+interface Props {
+  title: string;
+  image?: string;
+  url?: string;
+  label?: string;
+}
+const { title, image, url, label } = Astro.props;
+if (!title?.trim()) throw new Error("Project title is required");
+if (image !== undefined && !image.trim())
+  throw new Error(title + ": image path cannot be empty");
+if (
+  (url !== undefined || label !== undefined) &&
+  (!url?.trim() || !label?.trim())
+)
+  throw new Error(title + ": provide both url and label");
+---
+
+<article class="project">
+  <span class="wash" aria-hidden="true"></span>
+  <div class="thumbnail">
+    {image && (
+      <img
+        src={image}
+        alt=""
+        loading="lazy"
+        decoding="async"
+        width="336"
+        height="189"
+      />
+    )}
+  </div>
+  <div class="description">
+    <h3>{title}</h3>
+    <slot />
+    {url && label && (
+      <a class="action" href={url} aria-label={label + " — " + title}>
+        {label}
+      </a>
+    )}
+  </div>
+</article>

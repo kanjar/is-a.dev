@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="189" viewBox="0 0 336 189" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Six risk indicators compared with a reference profile</title>
+  <defs>
+    <linearGradient id="tint" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#81aeff" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#81aeff" stop-opacity="0"/>
+    </linearGradient>
+
+  </defs>
+  <rect width="336" height="189" fill="#101c33"/>
+  <path d="M0 35H336M0 90H336M0 145H336M64 0V189M116 0V189M168 0V189M220 0V189M272 0V189" stroke="#394a69" stroke-dasharray="4 5"/>
+  <g stroke="#54749e" stroke-width="1.4" stroke-linejoin="round">
+    <polygon points="254,94.5 211,169 125,169 82,94.5 125,20 211,20" opacity=".95"/>
+    <polygon points="231.6,94.5 199.8,149.6 136.2,149.6 104.4,94.5 136.2,39.4 199.8,39.4" opacity=".58"/>
+    <polygon points="209.3,94.5 188.6,130.2 147.4,130.2 126.7,94.5 147.4,58.8 188.6,58.8" opacity=".58"/>
+    <polygon points="186.9,94.5 177.5,110.9 158.5,110.9 149.1,94.5 158.5,78.1 177.5,78.1" opacity=".58"/>
+    <path d="M254,94.5L82,94.5 M211,169L125,20 M125,169L211,20" opacity=".72"/>
+  </g>
+  <polygon points="208.4,94.5 206.7,161.5 145.6,133.2 87.2,94.5 148.2,60.2 205.8,29" stroke="#629eff" stroke-width="2" stroke-dasharray="5 5" fill="#4a8af2" fill-opacity=".1"/>
+  <polygon points="241.1,94.5 194.2,139.9 128.4,163 119,94.5 134,35.7 189.9,56.5" fill="url(#tint)" stroke="#95bfff" stroke-width="3.5" stroke-linejoin="round"/>
+  <circle cx="241.1" cy="94.5" r="6" fill="#eaf3ff" stroke="#669fff" stroke-width="3"/>
+  <circle cx="194.2" cy="139.9" r="3.8" stroke="#95bfff" stroke-width="3" fill="#101c33"/>
+  <circle cx="128.4" cy="163" r="3.8" stroke="#95bfff" stroke-width="3" fill="#101c33"/>
+  <circle cx="119" cy="94.5" r="3.8" stroke="#95bfff" stroke-width="3" fill="#101c33"/>
+  <circle cx="134" cy="35.7" r="3.8" stroke="#95bfff" stroke-width="3" fill="#101c33"/>
+  <circle cx="189.9" cy="56.5" r="3.8" stroke="#95bfff" stroke-width="3" fill="#101c33"/>
+</svg>

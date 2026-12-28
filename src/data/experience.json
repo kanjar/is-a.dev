@@ -1,0 +1,89 @@
+[
+  {
+    "title": "React Engineer",
+    "company": "Caspian One for UBS",
+    "isContract": true,
+    "date": "2025 — Present",
+    "description": "I work on how UBS teams submit and reuse client onboarding requests. When a request fails, I trace it from the form through the services behind it. I’ve also built tools to help other developers reproduce bugs. To reduce licensing risk, I helped the team rely less on several third-party libraries, including AG Grid Enterprise.",
+    "tools": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Vitest",
+      "AG Grid",
+      "Less",
+      "GitLab",
+      "GitHub Copilot",
+      "Azure Application Insights"
+    ]
+  },
+  {
+    "title": "Senior Frontend Developer & Development Lead",
+    "company": "Emagine for Saxo Bank",
+    "isContract": true,
+    "date": "2018 — 2024",
+    "description": "As technical lead for a team working on Saxo’s trading apps, I worked with senior architects to explain the reasoning behind design decisions and helped the team apply them in code. I also built the developer portal that shows how to connect other applications to Saxo OpenAPI.",
+    "tools": [
+      "React",
+      "TypeScript",
+      "Redux",
+      "redux-tale",
+      "WebSockets",
+      "SignalR",
+      "Cypress",
+      "Jest",
+      "SCSS",
+      "Git",
+      ".NET"
+    ]
+  },
+  {
+    "title": "Frontend Lead & UI/UX Designer",
+    "company": "Solidbrain for ABB",
+    "isContract": true,
+    "date": "2015 — 2018",
+    "description": "I led frontend development and designed most of the interface for a tool ABB teams used to manage project risks. One design challenge was deciding what each person needed to see, from risks across a whole project to individual actions that needed follow-up.",
+    "tools": [
+      "Backbone.js",
+      "Knockout.js",
+      "Require.js",
+      "React",
+      "Less",
+      "Jasmine",
+      "Karma",
+      "Enzyme",
+      "Bootstrap"
+    ]
+  },
+  {
+    "title": "Senior Systems Architect, Mobility",
+    "company": "Pegasystems",
+    "date": "2010 — 2015",
+    "description": "I built mobile and desktop apps using HTML and JavaScript. I also worked on site with clients in Norway and the US, helping them decide what to build and estimating how long it would take.",
+    "tools": [
+      "JavaScript",
+      "Knockout.js",
+      "Electron",
+      "Kendo Mobile",
+      "XHTML 2.0",
+      "Less"
+    ]
+  },
+  {
+    "title": "Full-Stack Web Developer & Designer",
+    "company": "Freelance",
+    "date": "2002 — 2010",
+    "description": "I ran my own web projects, from the first conversation with a client to launch. Some clients needed a website to showcase a product. Others needed custom software to keep track of customers or manage a warehouse.",
+    "tools": [
+      "PHP",
+      "JavaScript",
+      "MySQL",
+      "SQLite",
+      "WordPress",
+      "Symfony",
+      "Yii",
+      "CodeIgniter",
+      "Smarty"
+    ]
+  }
+]

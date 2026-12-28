@@ -1,0 +1,32 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  script?: string;
+}
+const { title, description, script } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#0b1221" />
+    <link rel="icon" href="icon.svg" />
+    <link
+      rel="preload"
+      href="fonts/regular.woff"
+      as="font"
+      type="font/woff"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body id="top">
+    <slot />
+    {script && <script is:inline src={script}></script>}
+  </body>
+</html>

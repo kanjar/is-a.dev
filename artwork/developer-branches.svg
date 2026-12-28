@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="189" viewBox="0 0 336 189" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Terminal prompt with branching and merging development paths</title>
+  <defs>
+    <linearGradient id="tint" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#81aeff" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#81aeff" stop-opacity="0"/>
+    </linearGradient>
+
+  </defs>
+  <rect width="336" height="189" fill="#101c33"/>
+  <path d="M0 35H336M0 90H336M0 145H336M64 0V189M116 0V189M168 0V189M220 0V189M272 0V189" stroke="#394a69" stroke-dasharray="4 5"/>
+  <rect x="18" y="57" width="82" height="75" rx="11" fill="#101c33"/>
+  <rect x="18" y="57" width="82" height="75" rx="11" fill="url(#tint)" stroke="#95bfff" stroke-width="3"/>
+  <path d="M36 80L51 94.5L36 109 M57 109H80" stroke="#d4e6ff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke-linecap="round" stroke-width="3.5">
+    <path d="M121 94.5C153 94.5 145 39 180 39H222C257 39 249 94.5 281 94.5" stroke="#669fff"/>
+    <path d="M155 94.5C187 94.5 179 150 214 150H296" stroke="#5d86c8"/>
+    <path d="M100 94.5H312" stroke="#95bfff"/>
+  </g>
+  <circle cx="121" cy="94.5" r="5.8" stroke="#95bfff" stroke-width="3" fill="#101c33"/>
+  <circle cx="180" cy="39" r="5.8" stroke="#95bfff" stroke-width="3" fill="#101c33"/>
+  <circle cx="222" cy="39" r="5.8" stroke="#95bfff" stroke-width="3" fill="#101c33"/>
+  <circle cx="214" cy="150" r="5.8" stroke="#95bfff" stroke-width="3" fill="#101c33"/>
+  <circle cx="296" cy="150" r="5.8" stroke="#95bfff" stroke-width="3" fill="#101c33"/>
+  <circle cx="213" cy="94.5" r="5.8" stroke="#95bfff" stroke-width="3" fill="#101c33"/>
+  <circle cx="281" cy="94.5" r="5.8" stroke="#95bfff" stroke-width="3" fill="#101c33"/>
+  <circle cx="312" cy="94.5" r="6" fill="#eaf3ff" stroke="#669fff" stroke-width="3"/>
+</svg>
