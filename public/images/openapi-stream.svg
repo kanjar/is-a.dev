@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="189" viewBox="0 0 336 189" fill="none" role="img" aria-labelledby="title">
+  <title id="title">An API connection carrying three streams of live updates</title>
+  <defs>
+    <linearGradient id="tint" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#81aeff" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#81aeff" stop-opacity=".04"/>
+    </linearGradient>
+    <g id="feed">
+      <rect x="207" y="-19" width="115" height="38" rx="9" stroke="#81aeff" stroke-width="2" fill="url(#tint)"/>
+      <circle cx="221" r="4" fill="#eaf3ff"/>
+    </g>
+  </defs>
+  <rect width="336" height="189" fill="#101c33"/>
+  <path d="M0 35H336M0 90H336M0 145H336M64 0V189M116 0V189M168 0V189M220 0V189M272 0V189" stroke="#394a69" stroke-dasharray="4 5"/>
+  <g stroke="#95bfff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="14" y="46" width="99" height="96" rx="13" fill="url(#tint)"/>
+    <path d="M14 68H113M28 57h1m9 0h1m9 0h1M46 92l-12 11 12 11m34-22 12 11-12 11M69 86l-12 34"/>
+    <path d="M113 94h94M133 94c36 0 16-58 52-58h22M133 94c36 0 16 58 52 58h22" opacity=".7"/>
+    <use href="#feed" y="36"/>
+    <use href="#feed" y="94"/>
+    <use href="#feed" y="152"/>
+    <path d="M236 43l15-9 13 5 15-12 12 8 16-6M236 87l14 8 12-4 15 11 16-9 14 5M236 158l16-10 15 7 11-4 14 5 15-12"/>
+  </g>
+  <g fill="#eaf3ff" stroke="#669fff" stroke-width="3">
+    <circle cx="185" cy="36" r="5"/>
+    <circle cx="145" cy="94" r="5"/>
+    <circle cx="170" cy="146" r="5"/>
+  </g>
+</svg>

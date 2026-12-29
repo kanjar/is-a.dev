@@ -11,6 +11,10 @@
     "title": "SaxoTrader & SaxoInvestor",
     "image": "images/market-replay.svg"
   },
+  "saxo-openapi": {
+    "title": "Saxo OpenAPI Developer Portal",
+    "image": "images/openapi-stream.svg"
+  },
   "abb": {
     "title": "Managing project risks at ABB",
     "image": "images/risk-radar.svg"
